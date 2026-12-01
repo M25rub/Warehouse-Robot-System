@@ -1,0 +1,12 @@
+# ID NAME UNITWEIGHT(kg) REORDERLEVEL
+P101 Phone_Case 0.5 10
+P102 USB_Cable 0.3 15
+P103 Bluetooth_Speaker 1.5 5
+P104 Desk_Lamp 2.0 5
+P105 Office_Chair 12.0 2
+P106 Water_Bottle_Pack 6.0 4
+P107 Notebook_Set 1.0 10
+P108 Coffee_Maker 4.0 3
+P109 Monitor_24in 7.5 6
+P110 Yoga_Mat 1.2 6
+P111 Dumbbell_Set 15.0 2

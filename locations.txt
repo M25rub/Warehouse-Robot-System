@@ -1,0 +1,17 @@
+# ID TYPE NAME   (use _ instead of spaces in names)
+L01 PACKING Packing_Station_A
+L02 RACK Aisle_1_Bay
+L03 RACK Aisle_2_Bay
+L04 RACK Aisle_3_Bay
+L05 RACK Aisle_4_Bay
+L06 RACK Aisle_5_Bay
+L07 RACK Aisle_6_Bay
+L08 RACK Aisle_7_Bay
+L09 RACK Aisle_8_Bay
+L10 PACKING Packing_Station_B
+L11 CHARGING Charging_Bay_North
+L12 PACKING Packing_Station_C
+L13 CHARGING Charging_Bay_South
+L14 RACK Cold_Storage_Bay
+L15 RACK Bulk_Storage_Bay
+L16 RACK Overflow_Bay
